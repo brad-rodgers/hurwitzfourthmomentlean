@@ -1,0 +1,27 @@
+name: Build and check axioms
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Get Mathlib cache
+        run: lake exe cache get
+
+      # Solution.lean ends with #guard_msgs checks: the build fails unless each challenge theorem
+      # depends on exactly [propext, Classical.choice, Quot.sound].
+      - name: Build Challenge and Solution
+        run: lake build Challenge Solution

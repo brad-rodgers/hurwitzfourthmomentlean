@@ -1,0 +1,18 @@
+/.lake
+*.olean
+*.ilean
+# local machine and editor files that should never be published
+/.claude/
+/.bash*
+/.profile
+/.zprofile
+/.zshrc
+/.gitconfig
+/.ripgreprc
+/.mcp.json
+/.idea
+/.vscode
+/.cache/
+/.config/
+/.local/
+/.gitmodules
