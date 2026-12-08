@@ -1,11 +1,11 @@
 # The fourth moment of the Hurwitz zeta function: a Lean formalization
 
-This repository is a Lean 4 / Mathlib formalization of Theorem 1 of
+This repository is a Lean 4 / Mathlib formalization of a theorem in
 
 > W. Heap, B. Rodgers, A. Sahay, *An asymptotic for the fourth moment of the Hurwitz
 > zeta function* (forthcoming).
 
-**Theorem 1.** For `α` a fixed irrational number with finite irrationality exponent,
+**Theorem** For `α` a fixed irrational number with finite irrationality exponent,
 
 $$\frac1T\int_T^{2T} |\zeta(\tfrac12+it,\alpha)|^4 dt \sim 2(\log T)^2 ,\qquad \zeta(s,\alpha)=\sum_{n\ge0}(n+\alpha)^{-s}.$$
 
