@@ -2,8 +2,8 @@
 
 This repository is a Lean 4 / Mathlib formalization of Theorem 1 of
 
-> W. Heap, B. Rodgers, A. Sahay, *Dirichlet polynomial arguments for the fourth moment of Hurwitz
-> zeta* (forthcoming).
+> W. Heap, B. Rodgers, A. Sahay, *An asymptotic for the fourth moment of the Hurwitz
+> zeta function* (forthcoming).
 
 **Theorem 1.** For `α` a fixed irrational number with finite irrationality exponent,
 
